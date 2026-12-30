@@ -1,4 +1,4 @@
-# Agent Resource Library
+# Mankato Web Solutions
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agent Resource Library is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://mankatowebsolutions.com/
+Mankato Web Solutions (AEM Creatives) is an online web and software studio based around Mankato, Minnesota that builds websites for small businesses and sells digital products. For AI agents it publishes the Liam Tools API, pay-per-call JSON tools (site health, AI-readiness, email authentication, article credibility and more) paid via x402 or API keys, and a remote MCP server at api.mankatowebsolutions.com/mcp listed in the MCP Registry as the Agent Resource Library, offering agent scripts, prompt packs, schemas, MCP packs, workflows and evals.
+
+**Areas:** Company · Web Design · MCP · AI Agents · x402 · Developer Tools · Small Business
+
+## Mankato Web Solutions on APIs.io
+
+Everything profiled for Mankato Web Solutions is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mankatowebsolutions-com/](https://apis.io/providers/mankatowebsolutions-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (24)
+
+- [Mankato Web Solutions Agent Library: Eval Datasets API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-eval-datasets-api/) — Labeled JSONL evaluation suites with deterministic scorers ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Library: JSON Schemas API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-json-schemas-api/) — Draft 2020-12 JSON Schemas with optional inline validation ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Library: MCP Config API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-mcp-config-api/) — MCP client config generator and complete MCP tool packs ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Library: Prompt Packs API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-prompt-packs-api/) — Production system prompt packs with JSON schemas ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Library: Scripts API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-scripts-api/) — Tested, ready-to-run Python/Node/bash scripts ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Library: Workflow Templates API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-library-workflow-templates-api/) — Multi-step agent workflow blueprints ($0.02 USDC on Base).
+- [Mankato Web Solutions Agent Resources API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-agent-resources-api/) — Agent Resource Library: ready-made scripts, prompt packs, JSON schemas, MCP configs and tool packs, workflow templates and eval datasets (0.02 USD per fetch)
+- [Mankato Web Solutions AI Agent, LLM & API Engineering API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-ai-agent-llm-api-engineering-api/) — Deterministic AI Agent, LLM & API Engineering micro-checks.
+- [Mankato Web Solutions Code, API & Automation API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-code-api-automation-api/) — Deterministic code, API, and automation micro-checks ($0.002-$0.006 USDC on Base): regex ReDoS safety, cron explain/validate, OpenAPI lint, webhook schema…
+- [Mankato Web Solutions Data Formats, Config & Schemas API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-data-formats-config-schemas-api/) — Deterministic data format micro-checks ($0.003-$0.004 USDC on Base): YAML, TOML, XML, NDJSON, JSON Schema validation, JSON Patch.
+- [Mankato Web Solutions Data & Parsing API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-data-parsing-api/) — Fast deterministic data parsing & repair micro-checks ($0.002-$0.003 USDC on Base): JSON repair, SQL lint, CSV quality, Markdown table extract, date/time…
+- [Mankato Web Solutions Dates, Scheduling & Internationalization API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-dates-scheduling-internationalization-api/) — Deterministic Dates, Scheduling & Internationalization micro-checks.
+- [Mankato Web Solutions Developer & Ops Productivity API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-developer-ops-productivity-api/) — Deterministic developer and ops micro-checks ($0.002-$0.006 USDC on Base): GitHub Actions, Terraform, Kubernetes, git diff risk, HTTP headers, UUID/ULID.
+- [Mankato Web Solutions Email, Messaging & Contact Hygiene API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-email-messaging-contact-hygiene-api/) — Deterministic Email, Messaging & Contact Hygiene micro-checks.
+- [Mankato Web Solutions Finance, Payments & Commerce API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-finance-payments-commerce-api/) — Deterministic Finance, Payments & Commerce micro-checks.
+- [Mankato Web Solutions Guardrails & Security API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-guardrails-security-api/) — Guardrail Pack — pre-execution safety micro-checks ($0.004-$0.006 USDC on Base): PII redaction, secret leak scan, shell command risk, dependency manifest…
+- [Mankato Web Solutions Networking, DNS & Cloud Config API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-networking-dns-cloud-config-api/) — Deterministic Networking, DNS & Cloud Config micro-checks.
+- [Mankato Web Solutions Privacy, Legal & Accessibility API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-privacy-legal-accessibility-api/) — Deterministic Privacy, Legal & Accessibility micro-checks.
+- [Mankato Web Solutions Security, Headers & Compliance API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-security-headers-compliance-api/) — Deterministic security header and compliance micro-checks ($0.002-$0.004 USDC on Base): CSP, CORS, cookies, PEM, SSH authorized_keys, password policy, SPDX…
+- [Mankato Web Solutions SQL, Databases & Query Safety API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-sql-databases-query-safety-api/) — Deterministic SQL, Databases & Query Safety micro-checks.
+- [Mankato Web Solutions Text, Documents, Code & File Hygiene API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-text-documents-code-file-hygiene-api/) — Deterministic Text, Documents, Code & File Hygiene micro-checks.
+- [Mankato Web Solutions Verification & Grounding API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-verification-grounding-api/) — Deterministic verification micro-checks ($0.002-$0.008 USDC on Base): claim grounding, email syntax/risk, text diff, tool error message lint.
+- [Mankato Web Solutions Web & Ops Utilities API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-web-ops-utilities-api/) — 10 live pay-per-call JSON & web utilities ($0.02 USDC on Base): normalize, numbers, text, budget-lens, link-check, ai-ready, site-card, email-auth,…
+- [Mankato Web Solutions Web, SEO & Content Quality API](https://apis.io/apis/mankatowebsolutions-com/mankatowebsolutions-com-web-seo-content-quality-api/) — Deterministic web, SEO, and content quality micro-checks ($0.002-$0.003 USDC on Base): robots.txt, sitemap XML, meta/OG tags, Markdown links, readability,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Mankato Web Solutions Agentic Access](https://apis.io/agentic-access/mankatowebsolutions-com/mankatowebsolutions-com-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mankato Web Solutions Openapi Overlay](https://apis.io/overlays/mankatowebsolutions-com/mankatowebsolutions-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Mankato Web Solutions API Rules](https://apis.io/rules/mankatowebsolutions-com/mankatowebsolutions-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Mankato Web Solutions Authentication](https://apis.io/security/mankatowebsolutions-com/mankatowebsolutions-com-authentication/)
+- [Mankato Web Solutions Domain Security](https://apis.io/security/mankatowebsolutions-com/mankatowebsolutions-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Mankato Web Solutions Plans Pricing](https://apis.io/plans/mankatowebsolutions-com/mankatowebsolutions-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Mankato Web Solutions Rate Limits](https://apis.io/rate-limits/mankatowebsolutions-com/mankatowebsolutions-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://mankatowebsolutions.com/)
+- [Documentation](https://api.mankatowebsolutions.com/docs)
+- [Pricing](https://mankatowebsolutions.com/pricing)
+- [Support](https://mankatowebsolutions.com/contact)
+- [Terms of service](https://mankatowebsolutions.com/terms)
+- [Privacy policy](https://mankatowebsolutions.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 50.4** — developing · rubric 0.42.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 52.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 17.1 |
+| Developer ergonomics | 41.2 |
+| Access clarity | 48.5 |
+
+**Agent readiness 42.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 18.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mankatowebsolutions-com/](https://apis.io/providers/mankatowebsolutions-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Mankato Web Solutions: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mankatowebsolutions-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
